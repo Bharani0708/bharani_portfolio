@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bharanidharan J T | Cloud &amp; DevOps Portfolio</title>
+  <meta name="description" content="Cloud &amp; DevOps portfolio of Bharanidharan J T — B.E. Computer Science graduate with hands-on Cloud &amp; DevOps internship and training experience in AWS infrastructure, CI/CD, and cloud automation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Bharanidharan J T — Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>
+          </svg>
+        </span>
+        <span class="brand-text">Bharanidharan J T</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a
+          href="assets/Bharanidharan_Resume_26.pdf"
+          download="Bharanidharan_Resume_26.pdf"
+          class="btn btn-blue btn-sm resume-download-btn"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span>Download R&eacute;sum&eacute;</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Portfolio Home View -->
+    <div id="portfolio-home-view">
+      <!-- Hero Section -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-inner hero-inner-left">
+          <div class="hero-content">
+            <h1 id="hero-title" class="hero-name-big">Bharanidharan J T</h1>
+            <p class="hero-subtitle-lead">Cloud &amp; DevOps Portfolio</p>
+            <p class="hero-intro">
+              I&rsquo;m a B.E. Computer Science graduate with hands-on Cloud &amp; DevOps internship and training experience. I&rsquo;ve built practical projects in AWS infrastructure, CI/CD, and cloud automation.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">
+                <span>View Projects</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"/>
+                  <polyline points="12 5 19 12 12 19"/>
+                </svg>
+              </a>
+              <a
+                href="assets/Bharanidharan_Resume_26.pdf"
+                download="Bharanidharan_Resume_26.pdf"
+                class="btn btn-blue resume-download-btn"
+              >
+                <span>Download R&eacute;sum&eacute;</span>
+              </a>
+            </div>
+            <p class="eyebrow">
+              <span class="status-dot" aria-hidden="true"></span>
+              Junior Cloud Engineer &middot; AWS Cloud Support &middot; Junior DevOps Engineer
+            </p>
+          </div>
+          <div class="hero-3d-slot" aria-hidden="true">
+            <img src="assets/cloud-computing-bg.jpg" alt="" class="hero-3d-bg-img" />
+            <canvas id="cloud-3d-bg" class="hero-3d-canvas"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <!-- All Projects Card Grid -->
+      <section class="section" id="projects" aria-labelledby="projects-heading">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Projects</p>
+            <h2 id="projects-heading" class="section-title">Cloud Infrastructure, CI/CD &amp; Automation</h2>
+            <p class="section-subtitle">
+              Hands-on AWS, DevOps, migration, and web platform projects. Open any project for its architecture diagram, configuration details, and tools used.
+            </p>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project 1: Three-Tier AWS Architecture -->
+            <article class="project-card">
+              <div class="project-preview" aria-hidden="true">
+                <svg viewBox="0 0 360 160" class="preview-svg">
+                  <rect x="12" y="12" width="336" height="136" rx="10" fill="#FFFBF7" stroke="#FF6B00" stroke-opacity="0.4" stroke-dasharray="4 3" />
+                  <text x="24" y="30" fill="#C2410C" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600">VPC &bull; SECURITY GROUPS</text>
+                  <rect x="24" y="44" width="86" height="78" rx="7" fill="#FFFFFF" stroke="#CBD5E1" />
+                  <text x="67" y="69" text-anchor="middle" fill="#FF6B00" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600">TIER 1</text>
+                  <text x="67" y="88" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="12" font-weight="700">ALB</text>
+                  <text x="67" y="105" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="9">Presentation</text>
+
+                  <line x1="110" y1="83" x2="134" y2="83" stroke="#FF6B00" stroke-width="1.8" />
+                  <polygon points="134,79 141,83 134,87" fill="#FF6B00" />
+
+                  <rect x="142" y="44" width="94" height="78" rx="7" fill="#FFFFFF" stroke="#CBD5E1" />
+                  <text x="189" y="69" text-anchor="middle" fill="#FF6B00" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600">TIER 2</text>
+                  <text x="189" y="88" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="11" font-weight="700">EC2 + Nginx</text>
+                  <text x="189" y="105" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="9">Application</text>
+
+                  <line x1="236" y1="83" x2="254" y2="83" stroke="#FF6B00" stroke-width="1.8" />
+                  <polygon points="254,79 261,83 254,87" fill="#FF6B00" />
+
+                  <rect x="262" y="44" width="74" height="78" rx="7" fill="#FFFFFF" stroke="#CBD5E1" />
+                  <text x="299" y="69" text-anchor="middle" fill="#FF6B00" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600">TIER 3</text>
+                  <text x="299" y="88" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="12" font-weight="700">RDS</text>
+                  <text x="299" y="105" text-anchor="middle" fill="#475569" font-family="Inter, sans-serif" font-size="9">Database</text>
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Three-Tier AWS Architecture with Load Balancer</h3>
+                <p class="project-desc">
+                  Deployed a scalable three-tier web application on AWS with separate presentation, application, and database layers using ALB, EC2, VPC, Security Groups, RDS, and S3.
+                </p>
+                <ul class="tag-list" aria-label="Technologies used">
+                  <li>AWS EC2</li>
+                  <li>ALB</li>
+                  <li>VPC</li>
+                  <li>Amazon RDS</li>
+                  <li>S3</li>
+                  <li>Nginx</li>
+                </ul>
+                <div class="project-footer">
+                  <a href="#project-three-tier-aws" class="btn btn-primary btn-sm project-detail-trigger" data-project="three-tier-aws">
+                    <span>View Project</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="5" y1="12" x2="19" y2="12"/>
+                      <polyline points="12 5 19 12 12 19"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: Cloud & DevOps CI/CD Pipeline -->
+            <article class="project-card">
+              <div class="project-preview" aria-hidden="true">
+                <svg viewBox="0 0 360 160" class="preview-svg">
+                  <rect x="12" y="12" width="336" height="136" rx="10" fill="#FFFBF7" stroke="#CBD5E1" />
+                  <text x="24" y="30" fill="#C2410C" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600">JENKINS &amp; DOCKER CI/CD PIPELINE</text>
+
+                  <rect x="22" y="54" width="66" height="62" rx="7" fill="#FFFFFF" stroke="#CBD5E1" />
+                  <text x="55" y="82" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="11" font-weight="700">GitHub</text>
+                  <text x="55" y="99" text-anchor="middle" fill="#FF6B00" font-family="JetBrains Mono, monospace" font-size="8" font-weight="600">Source</text>
+
+                  <line x1="88" y1="85" x2="104" y2="85" stroke="#FF6B00" stroke-width="1.8" />
+                  <polygon points="104,81 110,85 104,89" fill="#FF6B00" />
+
+                  <rect x="111" y="54" width="70" height="62" rx="7" fill="#FFFFFF" stroke="#CBD5E1" />
+                  <text x="146" y="82" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="11" font-weight="700">Jenkins</text>
+                  <text x="146" y="99" text-anchor="middle" fill="#FF6B00" font-family="JetBrains Mono, monospace" font-size="8" font-weight="600">Build/Test</text>
+
+                  <line x1="181" y1="85" x2="197" y2="85" stroke="#FF6B00" stroke-width="1.8" />
+                  <polygon points="197,81 203,85 197,89" fill="#FF6B00" />
+
+                  <rect x="204" y="54" width="66" height="62" rx="7" fill="#FFFFFF" stroke="#CBD5E1" />
+                  <text x="237" y="82" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="11" font-weight="700">Docker</text>
+                  <text x="237" y="99" text-anchor="middle" fill="#FF6B00" font-family="JetBrains Mono, monospace" font-size="8" font-weight="600">Container</text>
+
+                  <line x1="270" y1="85" x2="284" y2="85" stroke="#FF6B00" stroke-width="1.8" />
+                  <polygon points="284,81 290,85 284,89" fill="#FF6B00" />
+
+                  <rect x="291" y="54" width="46" height="62" rx="7" fill="#FFF3E8" stroke="#FF6B00" />
+                  <text x="314" y="82" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="10" font-weight="700">AWS</text>
+                  <text x="314" y="99" text-anchor="middle" fill="#C2410C" font-family="JetBrains Mono, monospace" font-size="8" font-weight="600">Nginx</text>
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Cloud &amp; DevOps CI/CD Pipeline</h3>
+                <p class="project-desc">
+                  Automated application build, testing, containerization, and deployment processes by integrating GitHub, Jenkins, and Docker on AWS Linux infrastructure.
+                </p>
+                <ul class="tag-list" aria-label="Technologies used">
+                  <li>AWS</li>
+                  <li>GitHub</li>
+                  <li>Jenkins</li>
+                  <li>Docker</li>
+                  <li>Linux</li>
+                  <li>Nginx</li>
+                </ul>
+                <div class="project-footer">
+                  <a href="#project-cicd-pipeline" class="btn btn-primary btn-sm project-detail-trigger" data-project="cicd-pipeline">
+                    <span>View Project</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="5" y1="12" x2="19" y2="12"/>
+                      <polyline points="12 5 19 12 12 19"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3: AWS Lambda-Based Cost Optimization -->
+            <article class="project-card">
+              <div class="project-preview" aria-hidden="true">
+                <svg viewBox="0 0 360 160" class="preview-svg">
+                  <rect x="12" y="12" width="336" height="136" rx="10" fill="#FFFBF7" stroke="#CBD5E1" />
+                  <text x="24" y="30" fill="#C2410C" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600">SERVERLESS EVENT AUTOMATION</text>
+
+                  <rect x="24" y="54" width="84" height="62" rx="7" fill="#FFFFFF" stroke="#CBD5E1" />
+                  <text x="66" y="81" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="11" font-weight="700">Event Trigger</text>
+                  <text x="66" y="99" text-anchor="middle" fill="#FF6B00" font-family="JetBrains Mono, monospace" font-size="8" font-weight="600">IAM Role</text>
+
+                  <line x1="108" y1="85" x2="128" y2="85" stroke="#FF6B00" stroke-width="1.8" />
+                  <polygon points="128,81 134,85 128,89" fill="#FF6B00" />
+
+                  <rect x="135" y="50" width="90" height="70" rx="7" fill="#FFF3E8" stroke="#FF6B00" />
+                  <text x="180" y="77" text-anchor="middle" fill="#C2410C" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600">PYTHON</text>
+                  <text x="180" y="96" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="11" font-weight="700">AWS Lambda</text>
+
+                  <line x1="225" y1="74" x2="246" y2="66" stroke="#FF6B00" stroke-width="1.6" />
+                  <polygon points="245,62 252,64 247,69" fill="#FF6B00" />
+
+                  <line x1="225" y1="96" x2="246" y2="104" stroke="#FF6B00" stroke-width="1.6" />
+                  <polygon points="247,101 252,106 245,108" fill="#FF6B00" />
+
+                  <rect x="253" y="44" width="82" height="36" rx="6" fill="#FFFFFF" stroke="#CBD5E1" />
+                  <text x="294" y="66" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="10" font-weight="700">Amazon S3</text>
+
+                  <rect x="253" y="90" width="82" height="38" rx="6" fill="#FFFFFF" stroke="#CBD5E1" />
+                  <text x="294" y="113" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="10" font-weight="700">CloudWatch</text>
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">AWS Lambda-Based Cost Optimization</h3>
+                <p class="project-desc">
+                  Serverless event-driven automation using AWS Lambda, Python, S3, and IAM to optimize resource utilization, monitored via Amazon CloudWatch.
+                </p>
+                <ul class="tag-list" aria-label="Technologies used">
+                  <li>AWS Lambda</li>
+                  <li>Amazon S3</li>
+                  <li>CloudWatch</li>
+                  <li>Python</li>
+                  <li>AWS IAM</li>
+                </ul>
+                <div class="project-footer">
+                  <a href="#project-lambda-cost" class="btn btn-primary btn-sm project-detail-trigger" data-project="lambda-cost">
+                    <span>View Project</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="5" y1="12" x2="19" y2="12"/>
+                      <polyline points="12 5 19 12 12 19"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4: EC2 to RDS Database Migration -->
+            <article class="project-card">
+              <div class="project-preview" aria-hidden="true">
+                <svg viewBox="0 0 360 160" class="preview-svg">
+                  <rect x="12" y="12" width="336" height="136" rx="10" fill="#FFFBF7" stroke="#CBD5E1" />
+                  <text x="24" y="30" fill="#C2410C" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600">MYSQL DATABASE MIGRATION</text>
+
+                  <rect x="24" y="54" width="92" height="64" rx="7" fill="#FFFFFF" stroke="#CBD5E1" />
+                  <text x="70" y="81" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="11" font-weight="700">EC2 MySQL</text>
+                  <text x="70" y="99" text-anchor="middle" fill="#475569" font-family="JetBrains Mono, monospace" font-size="8">Source Host</text>
+
+                  <line x1="116" y1="86" x2="138" y2="86" stroke="#FF6B00" stroke-width="1.8" />
+                  <polygon points="138,82 145,86 138,90" fill="#FF6B00" />
+
+                  <rect x="146" y="54" width="76" height="64" rx="7" fill="#FFF3E8" stroke="#FF6B00" />
+                  <text x="184" y="81" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="11" font-weight="700">AWS DMS</text>
+                  <text x="184" y="99" text-anchor="middle" fill="#C2410C" font-family="JetBrains Mono, monospace" font-size="8">Migration</text>
+
+                  <line x1="222" y1="86" x2="244" y2="86" stroke="#FF6B00" stroke-width="1.8" />
+                  <polygon points="244,82 251,86 244,90" fill="#FF6B00" />
+
+                  <rect x="252" y="54" width="84" height="64" rx="7" fill="#FFFFFF" stroke="#CBD5E1" />
+                  <text x="294" y="81" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="11" font-weight="700">Amazon RDS</text>
+                  <text x="294" y="99" text-anchor="middle" fill="#FF6B00" font-family="JetBrains Mono, monospace" font-size="8" font-weight="600">VPC + SG</text>
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">EC2 to RDS Database Migration</h3>
+                <p class="project-desc">
+                  Migrated a MySQL database from an EC2-hosted environment to Amazon RDS using AWS DMS, configuring VPC networking and Security Groups for secure connectivity.
+                </p>
+                <ul class="tag-list" aria-label="Technologies used">
+                  <li>AWS EC2</li>
+                  <li>Amazon RDS</li>
+                  <li>AWS DMS</li>
+                  <li>MySQL</li>
+                  <li>VPC</li>
+                  <li>Security Groups</li>
+                </ul>
+                <div class="project-footer">
+                  <a href="#project-ec2-rds-migration" class="btn btn-primary btn-sm project-detail-trigger" data-project="ec2-rds-migration">
+                    <span>View Project</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="5" y1="12" x2="19" y2="12"/>
+                      <polyline points="12 5 19 12 12 19"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 5: On-Premises Application Migration to Cloud -->
+            <article class="project-card">
+              <div class="project-preview" aria-hidden="true">
+                <svg viewBox="0 0 360 160" class="preview-svg">
+                  <rect x="12" y="12" width="336" height="136" rx="10" fill="#FFFBF7" stroke="#CBD5E1" />
+                  <text x="24" y="30" fill="#C2410C" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600">ON-PREMISES TO AWS CLOUD</text>
+
+                  <rect x="24" y="54" width="92" height="64" rx="7" fill="#FFFFFF" stroke="#CBD5E1" />
+                  <text x="70" y="81" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="11" font-weight="700">On-Premises</text>
+                  <text x="70" y="99" text-anchor="middle" fill="#475569" font-family="JetBrains Mono, monospace" font-size="8">App + DB</text>
+
+                  <line x1="116" y1="86" x2="148" y2="86" stroke="#FF6B00" stroke-width="2" />
+                  <polygon points="148,82 156,86 148,90" fill="#FF6B00" />
+
+                  <rect x="158" y="44" width="178" height="84" rx="8" fill="#FFF3E8" stroke="#FF6B00" stroke-dasharray="4 3" />
+                  <text x="247" y="64" text-anchor="middle" fill="#C2410C" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600">AWS VPC</text>
+                  <rect x="170" y="74" width="74" height="42" rx="5" fill="#FFFFFF" stroke="#CBD5E1" />
+                  <text x="207" y="99" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="10" font-weight="700">EC2 + Nginx</text>
+                  <rect x="252" y="74" width="72" height="42" rx="5" fill="#FFFFFF" stroke="#CBD5E1" />
+                  <text x="288" y="99" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="10" font-weight="700">RDS + S3</text>
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">On-Premises Application Migration to Cloud</h3>
+                <p class="project-desc">
+                  Migrated an on-premises application environment to AWS Cloud by configuring compute, storage, networking, and database services on EC2, RDS, S3, Nginx, and Linux.
+                </p>
+                <ul class="tag-list" aria-label="Technologies used">
+                  <li>AWS EC2</li>
+                  <li>VPC</li>
+                  <li>S3</li>
+                  <li>RDS</li>
+                  <li>Linux</li>
+                  <li>Nginx</li>
+                  <li>MySQL</li>
+                </ul>
+                <div class="project-footer">
+                  <a href="#project-onprem-migration" class="btn btn-primary btn-sm project-detail-trigger" data-project="onprem-migration">
+                    <span>View Project</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="5" y1="12" x2="19" y2="12"/>
+                      <polyline points="12 5 19 12 12 19"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 6: Digital Notice Board & Alert Management System -->
+            <article class="project-card">
+              <div class="project-preview" aria-hidden="true">
+                <svg viewBox="0 0 360 160" class="preview-svg">
+                  <rect x="12" y="12" width="336" height="136" rx="10" fill="#FFFBF7" stroke="#CBD5E1" />
+                  <text x="24" y="30" fill="#C2410C" font-family="JetBrains Mono, monospace" font-size="9" font-weight="600">REAL-TIME NOTICE &amp; ALERT FLOW</text>
+
+                  <rect x="24" y="54" width="84" height="64" rx="7" fill="#FFFFFF" stroke="#CBD5E1" />
+                  <text x="66" y="81" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="11" font-weight="700">React.js</text>
+                  <text x="66" y="99" text-anchor="middle" fill="#475569" font-family="JetBrains Mono, monospace" font-size="8">Auth + UI</text>
+
+                  <line x1="108" y1="86" x2="128" y2="86" stroke="#FF6B00" stroke-width="1.8" />
+                  <polygon points="128,82 134,86 128,90" fill="#FF6B00" />
+
+                  <rect x="135" y="54" width="90" height="64" rx="7" fill="#FFF3E8" stroke="#FF6B00" />
+                  <text x="180" y="81" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="11" font-weight="700">Django</text>
+                  <text x="180" y="99" text-anchor="middle" fill="#C2410C" font-family="JetBrains Mono, monospace" font-size="8">SQLite + ML</text>
+
+                  <line x1="225" y1="86" x2="245" y2="86" stroke="#FF6B00" stroke-width="1.8" />
+                  <polygon points="245,82 251,86 245,90" fill="#FF6B00" />
+
+                  <rect x="252" y="54" width="84" height="64" rx="7" fill="#FFFFFF" stroke="#CBD5E1" />
+                  <text x="294" y="81" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="11" font-weight="700">Gmail SMTP</text>
+                  <text x="294" y="99" text-anchor="middle" fill="#FF6B00" font-family="JetBrains Mono, monospace" font-size="8" font-weight="600">Alerts</text>
+                </svg>
+              </div>
+              <div class="project-body">
+                <h3 class="project-title">Digital Notice Board &amp; Alert Management System</h3>
+                <p class="project-desc">
+                  Developed a Django-based web platform for publishing and managing notices in real time, with user authentication, deadline reminders, and automated notifications.
+                </p>
+                <ul class="tag-list" aria-label="Technologies used">
+                  <li>React.js</li>
+                  <li>Django</li>
+                  <li>Python</li>
+                  <li>SQLite</li>
+                  <li>LightGBM</li>
+                  <li>DistilBERT</li>
+                  <li>Gmail SMTP</li>
+                </ul>
+                <div class="project-footer">
+                  <a href="#project-notice-board" class="btn btn-primary btn-sm project-detail-trigger" data-project="notice-board">
+                    <span>View Project</span>
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="5" y1="12" x2="19" y2="12"/>
+                      <polyline points="12 5 19 12 12 19"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience Section -->
+      <section class="section section-alt" id="experience" aria-labelledby="experience-heading">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Experience</p>
+            <h2 id="experience-heading" class="section-title">Internships &amp; Practical Exposure</h2>
+            <p class="section-subtitle">
+              Hands-on exposure across cloud computing and Python/IoT internships.
+            </p>
+          </div>
+
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="timeline-card">
+                <div class="timeline-meta">
+                  <span class="badge-period">2025 &middot; 1 Month</span>
+                </div>
+                <h3 class="timeline-role">Cloud Computing Intern</h3>
+                <p class="timeline-org">Shahar Technologies (OPC) Private Limited</p>
+                <p class="timeline-desc">
+                  Gained practical exposure to cloud computing concepts, cloud services, and deployment techniques.
+                </p>
+              </div>
+            </li>
+
+            <li class="timeline-item">
+              <div class="timeline-card">
+                <div class="timeline-meta">
+                  <span class="badge-period">2022 &middot; 1 Month</span>
+                </div>
+                <h3 class="timeline-role">Python &amp; IOT Intern</h3>
+                <p class="timeline-org">IMAGECON India Private Limited</p>
+                <p class="timeline-desc">
+                  Gained Python and IoT concepts in solution development, sensor integration, and device communication.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Skills, Education & Training Section -->
+      <section class="section" id="skills" aria-labelledby="skills-heading">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Skills, Education &amp; Training</p>
+            <h2 id="skills-heading" class="section-title">Technical Stack &amp; Academic Background</h2>
+          </div>
+
+          <div class="skills-grid" aria-label="Technical skills grouped by domain">
+            <div class="skill-group">
+              <h3 class="skill-group-title">AWS</h3>
+              <ul class="skill-tags">
+                <li>EC2</li>
+                <li>S3</li>
+                <li>RDS</li>
+                <li>VPC</li>
+                <li>DMS</li>
+                <li>IAM</li>
+                <li>Lambda</li>
+                <li>Application Load Balancer</li>
+                <li>Amazon CloudWatch</li>
+                <li>Security Groups</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3 class="skill-group-title">Linux &amp; Scripting</h3>
+              <ul class="skill-tags">
+                <li>Linux User &amp; Group Management</li>
+                <li>Package Management</li>
+                <li>System Services &amp; Performance</li>
+                <li>Bash Shell Scripting</li>
+                <li>PowerShell</li>
+                <li>Windows CMD Prompt</li>
+                <li>Python</li>
+                <li>Nginx</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3 class="skill-group-title">CI/CD, IaC &amp; Monitoring</h3>
+              <ul class="skill-tags">
+                <li>Git</li>
+                <li>GitHub</li>
+                <li>Maven</li>
+                <li>Docker</li>
+                <li>Jenkins</li>
+                <li>Ansible</li>
+                <li>Kubernetes</li>
+                <li>Terraform</li>
+                <li>Grafana</li>
+                <li>Prometheus</li>
+              </ul>
+            </div>
+
+            <div class="skill-group">
+              <h3 class="skill-group-title">Databases</h3>
+              <ul class="skill-tags">
+                <li>MySQL</li>
+                <li>MariaDB</li>
+                <li>SQLite</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="edu-training-grid">
+            <div class="credential-panel">
+              <h3 class="subsection-title">Education</h3>
+              <ul class="credential-list">
+                <li class="credential-item">
+                  <div class="credential-top">
+                    <h4>B.E., Computer Science and Engineering</h4>
+                    <span class="credential-date">May 2026</span>
+                  </div>
+                  <p class="credential-org">University College of Engineering &ndash; Anna University</p>
+                  <p class="credential-detail">CGPA: 7.7</p>
+                </li>
+                <li class="credential-item">
+                  <div class="credential-top">
+                    <h4>Diploma, Computer Science and Engineering</h4>
+                    <span class="credential-date">Jun 2023</span>
+                  </div>
+                  <p class="credential-org">Government Polytechnic College</p>
+                  <p class="credential-detail">Percentage: 90%</p>
+                </li>
+                <li class="credential-item">
+                  <div class="credential-top">
+                    <h4>Secondary School Leaving Certificate</h4>
+                    <span class="credential-date">Mar 2020</span>
+                  </div>
+                  <p class="credential-org">Sri Vinayaga Matriculation Higher Secondary School</p>
+                  <p class="credential-detail">Percentage: 94%</p>
+                </li>
+              </ul>
+            </div>
+
+            <div class="credential-panel">
+              <h3 class="subsection-title">Training &amp; Certifications</h3>
+              <ul class="credential-list">
+                <li class="credential-item">
+                  <div class="credential-top">
+                    <h4>Cloud Computing &amp; DevOps</h4>
+                    <span class="credential-date">2026</span>
+                  </div>
+                  <p class="credential-org">ACTE Technologies, Bengaluru</p>
+                  <p class="credential-detail">3-Month Training Certificate</p>
+                </li>
+                <li class="credential-item">
+                  <div class="credential-top">
+                    <h4>Cloud Computing</h4>
+                    <span class="credential-date">2025</span>
+                  </div>
+                  <p class="credential-org">Shahar Technologies (OPC) Pvt. Ltd.</p>
+                  <p class="credential-detail">1-Month Internship Certificate</p>
+                </li>
+                <li class="credential-item">
+                  <div class="credential-top">
+                    <h4>Python &amp; IOT</h4>
+                    <span class="credential-date">2022</span>
+                  </div>
+                  <p class="credential-org">Imagecon India Pvt. Ltd.</p>
+                  <p class="credential-detail">1-Month Internship Certificate</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Redesigned Contact Section -->
+      <section class="section section-alt" id="contact" aria-labelledby="contact-heading">
+        <div class="container">
+          <div class="section-header">
+            <p class="section-kicker">Contact</p>
+            <h2 id="contact-heading" class="section-title">Get in Touch</h2>
+            <p class="section-subtitle">
+              Open to Junior Cloud Engineer, AWS Cloud Support, and Junior DevOps Engineer roles.
+            </p>
+          </div>
+
+          <div class="contact-layout">
+            <!-- Left: Contact Details & Social Links -->
+            <div class="contact-info-panel">
+              <div class="contact-detail-list">
+                <div class="contact-detail-item">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <rect width="20" height="16" x="2" y="4" rx="2"/>
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="contact-label">Email</span>
+                    <a href="mailto:bharanidharanj26@gmail.com" class="contact-value">bharanidharanj26@gmail.com</a>
+                  </div>
+                </div>
+
+                <div class="contact-detail-item">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="contact-label">Phone</span>
+                    <a href="tel:+918667050276" class="contact-value">+91 86670 50276</a>
+                  </div>
+                </div>
+
+                <div class="contact-detail-item">
+                  <span class="contact-icon" aria-hidden="true">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                      <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                  </span>
+                  <div>
+                    <span class="contact-label">Location</span>
+                    <span class="contact-value">Bengaluru, Karnataka, India</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="social-links-block">
+                <h3 class="social-heading">Profiles &amp; Repository</h3>
+                <div class="social-actions">
+                  <a
+                    href="https://www.linkedin.com/in/bharanidharan01"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-link-btn"
+                  >
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                      <rect width="4" height="12" x="2" y="9"/>
+                      <circle cx="4" cy="4" r="2"/>
+                    </svg>
+                    <span>LinkedIn</span>
+                  </a>
+
+                  <a
+                    href="https://github.com/Bharani0708"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-link-btn"
+                    aria-label="GitHub Profile"
+                  >
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+                    </svg>
+                    <span>GitHub</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Email Form (Gmail Compose Flow) -->
+            <form class="contact-form-card" id="contact-form" novalidate>
+              <h3 class="form-title">Send a Message via Gmail</h3>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="contact-name">Name <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input type="text" id="contact-name" name="name" placeholder="Your name" required />
+                  <span class="field-error" id="error-name" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="contact-to-email">To Email <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input type="email" id="contact-to-email" name="toEmail" value="bharanidharanj26@gmail.com" required />
+                  <span class="field-error" id="error-to-email" role="alert"></span>
+                </div>
+
+                <div class="form-field form-field-full">
+                  <label for="contact-subject">Subject <span class="required-mark" aria-hidden="true">*</span></label>
+                  <input type="text" id="contact-subject" name="subject" placeholder="Cloud / DevOps opportunity" required />
+                  <span class="field-error" id="error-subject" role="alert"></span>
+                </div>
+
+                <div class="form-field form-field-full">
+                  <label for="contact-message">Message <span class="required-mark" aria-hidden="true">*</span></label>
+                  <textarea id="contact-message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+                  <span class="field-error" id="error-message" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="contact-send-btn">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="22" y1="2" x2="11" y2="13"/>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                  </svg>
+                  <span>Send</span>
+                </button>
+                <p class="form-helper-note">Opens a prefilled Gmail compose tab so you can complete sending inside Gmail.</p>
+              </div>
+              <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Single-Page Project Detail Pop-Up Modal -->
+    <div
+      class="modal-backdrop"
+      id="project-detail-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="detail-title"
+      hidden
+    >
+      <div class="modal-dialog" tabindex="-1">
+        <div class="modal-header">
+          <div>
+            <p class="mono-label" id="detail-kicker">PROJECT // 01</p>
+            <h2 id="detail-title" class="modal-title">Project Title</h2>
+          </div>
+          <div class="modal-header-actions">
+            <button type="button" class="btn btn-secondary btn-sm" id="back-to-projects-btn">Back to Projects</button>
+            <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close project pop-up">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18"/>
+                <line x1="6" y1="6" x2="18" y2="18"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="modal-body">
+          <ul class="tag-list" id="detail-tags" aria-label="Tools I used"></ul>
+
+          <div class="detail-visual-block">
+            <h3 class="detail-section-heading">Architecture &amp; Workflow Visual</h3>
+            <div class="detail-diagram-wrap" id="detail-diagram"></div>
+          </div>
+
+          <div class="detail-content-grid">
+            <section class="detail-section">
+              <h3 class="detail-section-heading">Project Overview</h3>
+              <p id="detail-overview"></p>
+            </section>
+
+            <section class="detail-section">
+              <h3 class="detail-section-heading">What I Built &amp; Configured</h3>
+              <ul class="detail-list" id="detail-configured"></ul>
+            </section>
+
+            <section class="detail-section">
+              <h3 class="detail-section-heading">Tools Used</h3>
+              <ul class="tag-list" id="detail-tools"></ul>
+            </section>
+
+            <section class="detail-section">
+              <h3 class="detail-section-heading">Verification &amp; Outcomes</h3>
+              <ul class="detail-list" id="detail-verification"></ul>
+            </section>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary btn-sm" id="detail-prev-btn">Previous Project</button>
+          <button type="button" class="btn btn-primary btn-sm" id="detail-next-btn">Next Project</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Bharanidharan J T. Cloud &amp; DevOps Portfolio.</p>
+      <div class="footer-links">
+        <a href="https://github.com/Bharani0708" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/bharanidharan01" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="#top">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
